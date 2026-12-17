@@ -1,4 +1,6 @@
 # Text-to-SQL Analytics Agent
+[![tests](https://github.com/sumanth4005/text-to-sql-analytics-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/sumanth4005/text-to-sql-analytics-agent/actions/workflows/tests.yml) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 > Ask a database a question in plain English and get back the SQL, the answer and a chart. It is read-only, with 4 safety layers and an automatic retry that fixes failed queries.
 
 **Results (own eval set, offline rule planner):** 24/24 execution accuracy · 4/4 write or out-of-scope requests handled safely · p95 latency 1.2 ms · 23 tests passing
