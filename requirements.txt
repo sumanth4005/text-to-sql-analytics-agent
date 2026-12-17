@@ -1,0 +1,3 @@
+pytest>=7
+# optional, for the LLM planner:
+# openai>=1.0
