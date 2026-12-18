@@ -5,6 +5,8 @@
 
 **Results (own eval set, offline rule planner):** 24/24 execution accuracy · 4/4 write or out-of-scope requests handled safely · p95 latency 1.2 ms · 23 tests passing
 
+![Text-to-SQL agent: real output](demo.png)
+
 ```mermaid
 flowchart LR
     Q[Question] --> P[Planner<br/>rule-based or LLM]
